@@ -1,9 +1,9 @@
 ---
 title: "11 Fun Foods to Trick Your Sweet Tooth ..."
-description: "Dates and Almonds; Sorbet; Dark Chocolate Coconut Water; Dressed-up Yogurt; Smoothie; More ..."
+description: "Dates and Almonds; Sorbet; Dark Chocolate Coconut Water; Dressed-up Yogurt; Smoothie"
 url: "https://weightloss.allwomenstalk.com/fun-foods-to-trick-your-sweet-tooth/"
 category: "weightloss"
-last_updated: "2026-09-02"
+last_updated: "2026-12-15"
 ---
 
 # 11 Fun Foods to Trick Your Sweet Tooth ...

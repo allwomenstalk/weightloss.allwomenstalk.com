@@ -1,9 +1,9 @@
 ---
 title: "Awesome Ways to Work on Your Summer Bod in Spring ..."
-description: "BREAKFAST; DON’T DIET. PORTION; CUT SUGARY DRINKS; SWEAT (at LEAST a LITTLE); The RIGHT MINDSET; More ..."
+description: "BREAKFAST; DON’T DIET. PORTION; CUT SUGARY DRINKS; SWEAT (at LEAST a LITTLE); The RIGHT MINDSET"
 url: "https://weightloss.allwomenstalk.com/ways-to-start-working-on-your-summer-body-in-spring/"
 category: "weightloss"
-last_updated: "2026-09-02"
+last_updated: "2026-12-15"
 ---
 
 # Awesome Ways to Work on Your Summer Bod in Spring ...
