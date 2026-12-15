@@ -1,5 +1,5 @@
 ---
-title: "One Size Does Not Fit All 🤐- Aim for Healthy , Not Skinny ..."
+title: "One Size Does Not Fit All - Aim for Healthy , Not Skinny ..."
 description: "Negative body image is more prevalent than anyone really knows. It’s a private battle in most cases, and equally rampant among men and women, although women…"
 url: "https://weightloss.allwomenstalk.com/why-being-skinny-doesnt-always-mean-healthy/"
 category: "weightloss"

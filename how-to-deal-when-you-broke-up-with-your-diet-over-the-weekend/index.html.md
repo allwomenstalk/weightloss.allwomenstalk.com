@@ -1,12 +1,12 @@
 ---
-title: "How to Deal when You Broke up with Your Diet 🥗 over the Weekend ..."
+title: "How to Deal when You Broke up with Your Diet over the Weekend ..."
 description: "Omega 3; Sleep; Probiotics; Cardio; Detox"
 url: "https://weightloss.allwomenstalk.com/how-to-deal-when-you-broke-up-with-your-diet-over-the-weekend/"
 category: "weightloss"
 last_updated: "2026-12-15"
 ---
 
-# How to Deal when You Broke up with Your Diet 🥗 over the Weekend ...
+# How to Deal when You Broke up with Your Diet over the Weekend ...
 
 Anyone who has ever made the decision to go on a diet will know that the weekends can be an absolute minefield of temptation! If you are spending time with family or friends, and you are doing things that are different from your normal work week routine, it can be really easy to stray from your diet and indulge in a few unhealthy eating habits. When you are thinking long-term with your diet plan, it’s not about punishing yourself for indulging, it’s all about how you react and get back on the wagon! Here is **how to deal when you broke up with your diet over the weekend**!
 

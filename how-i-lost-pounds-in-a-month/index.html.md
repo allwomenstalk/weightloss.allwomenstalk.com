@@ -1,12 +1,12 @@
 ---
-title: "How I Lost 20 Pounds in a Month ⌛️ ..."
+title: "How I Lost 20 Pounds in a Month ..."
 description: "I Found a Work out That I Actually Enjoyed; I Worked out at the Same Time Every Day; I Kept an Honest Food Diary; I Created a Vision Board for My Goals"
 url: "https://weightloss.allwomenstalk.com/how-i-lost-pounds-in-a-month/"
 category: "weightloss"
 last_updated: "2026-12-15"
 ---
 
-# How I Lost 20 Pounds in a Month ⌛️ ...
+# How I Lost 20 Pounds in a Month ...
 
 I want to share with you a journey I have recently taken – a weight loss journey. Sitting at my computer all day, not eating properly, not getting enough exercise and not getting enough sleep equaled one thing – weight gain. When I decided to do something about it, I could have opted for steady weight loss over a longer period but that’s not how I do things. I’m a kinda intensive type of gal and driven. So I know that with a difficult target and a heavy-hitting goal, I’m more motivated. The goal I set? To lose 20lbs in a month. Did I do it? You betcha! On day 33 I had lost 21lbs and 3 ounces. Here’s how:
 

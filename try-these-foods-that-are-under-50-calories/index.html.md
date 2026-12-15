@@ -1,12 +1,12 @@
 ---
-title: "These Delicious Foods Are Less than ⏬ 50 Calories!"
+title: "These Delicious Foods Are Less than 50 Calories!"
 description: "Cauliflower; Strawberry; Spinach; Pickle; Broccoli"
 url: "https://weightloss.allwomenstalk.com/try-these-foods-that-are-under-50-calories/"
 category: "weightloss"
 last_updated: "2026-12-15"
 ---
 
-# These Delicious Foods Are Less than ⏬ 50 Calories!
+# These Delicious Foods Are Less than 50 Calories!
 
 Sometimes you just want a small snack to cut your cravings and hold you over to your next meal. I know I have this feeling often a few hours before dinner. But I do not want to over indulge so calories are important too. If you are like me, then you should certainly try these 7 foods that are under 50 calories. These snacks include fruit, veggies and more. And these foods can help to satisfy your snack attack without guilt. So check out these guilt free small snacks to keep you smiling and satisfying!
 
