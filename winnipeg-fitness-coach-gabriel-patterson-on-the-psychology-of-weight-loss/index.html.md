@@ -3,7 +3,7 @@ title: "Winnipeg Fitness Coach, Gabriel Patterson on the Psychology of Weight Lo
 description: "The latest study from the National Health and Nutrition Examination Survey indicates the obesity rate in the United States is almost 40 percent. Yet, the…"
 url: "https://weightloss.allwomenstalk.com/winnipeg-fitness-coach-gabriel-patterson-on-the-psychology-of-weight-loss/"
 category: "weightloss"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Winnipeg Fitness Coach, Gabriel Patterson on the Psychology of Weight Loss ...
@@ -23,15 +23,15 @@ Losing weight is a constant battle for some people. Despite their efforts to exe
 ## Related Posts
 
 - [5 Things Doctors Want You to Know about Weight Los...](https://weightloss.allwomenstalk.com/things-doctors-want-you-to-know-about-weight-loss/)
-- [18 of Today's Heavenly Healthy Eats for Girls Who ...](https://diet.allwomenstalk.com/best-healthy-eating-accounts-on-instagram-7/)
 - [6 so-Called Weight Loss 'Fads' That Actually Reduc...](https://weightloss.allwomenstalk.com/so-called-weight-loss-fads-that-actually-reduce-the-number-on-the-scale/)
 - [Tips for Keeping the Weight off While on Vacation ...](https://travel.allwomenstalk.com/tips-for-keeping-the-weight-off-while-on-vacation/)
 - [Keto Diet - Everything You Need to Know to Finally...](https://diet.allwomenstalk.com/keto-diet-everything-you-need-to-know-to-finally-lose-weight/)
-- [12 of Today's Scrumptious Healthy Eats for Girls W...](https://diet.allwomenstalk.com/of-todays-scrumptious-healthy-eats-for-girls-who-want-to-drop-some-weight/)
-- [How Drinking More Water Can Help You Lose Weight ....](https://weightloss.allwomenstalk.com/how-drinking-more-water-can-help-you-lose-weight/)
 - [Achieving Your Weight Loss Goals One Day at a Time...](https://weightloss.allwomenstalk.com/achieving-your-weight-loss-goals-one-day-at-a-time/)
-- [How to lose weight – Top 20 Simple Tips from Diet ...](https://weightloss.allwomenstalk.com/tips-how-to-lose-weight/)
 - [Weightloss and CBD Oil: the Perfect Guide for Begi...](https://weightloss.allwomenstalk.com/weightloss-and-cbd-oil-the-perfect-guide-for-beginners/)
+- [12 of Today's Scrumptious Healthy Eats for Girls W...](https://diet.allwomenstalk.com/of-todays-scrumptious-healthy-eats-for-girls-who-want-to-drop-some-weight/)
+- [How to lose weight – Top 20 Simple Tips from Diet ...](https://weightloss.allwomenstalk.com/tips-how-to-lose-weight/)
+- [How Drinking More Water Can Help You Lose Weight ....](https://weightloss.allwomenstalk.com/how-drinking-more-water-can-help-you-lose-weight/)
+- [18 of Today's Heavenly Healthy Eats for Girls Who ...](https://diet.allwomenstalk.com/best-healthy-eating-accounts-on-instagram-7/)
 - [Top 10 Motivational Quotes for Losing Weight ...](https://weightloss.allwomenstalk.com/top-motivational-quotes-for-losing-weight/)
 - [7 Steps to Weight Loss Mindfulness ...](https://weightloss.allwomenstalk.com/steps-to-weight-loss-mindfulness/)
 

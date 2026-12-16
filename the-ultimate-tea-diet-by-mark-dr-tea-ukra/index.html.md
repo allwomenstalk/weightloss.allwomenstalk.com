@@ -3,7 +3,7 @@ title: "The Ultimate Tea Diet by Mark \"Dr. Tea\" Ukra ..."
 description: "Ladies, you are going to love this diet! Do you like hot tea or cold tea? Dr. Tea has you covered! I personally own a copy of his book and it is so…"
 url: "https://weightloss.allwomenstalk.com/the-ultimate-tea-diet-by-mark-dr-tea-ukra/"
 category: "weightloss"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # The Ultimate Tea Diet by Mark "Dr. Tea" Ukra ...
@@ -30,16 +30,16 @@ Good luck!
 
 ## Related Posts
 
-- [dollar tree cocoa powder](https://food.allwomenstalk.com/dollar-tree-coffee-station-and-hot-cocoa-bar/)
-- [dirty soda recipes](https://food.allwomenstalk.com/tasty-and-unique-dirty-coke-mocktail/)
 - [taiwan bubble tea](https://food.allwomenstalk.com/delicious-and-authentic-taiwanese-milk-tea-recipe/)
-- [how to make tea with a keurig](https://food.allwomenstalk.com/redneck-tea-with-a-keurig/)
-- [red vegetable juice](https://food.allwomenstalk.com/revitalizing-red-vegetable-drinks/)
-- [starbucks strawberry jam](https://food.allwomenstalk.com/copycat-recipe-of-starbucks-sugar-free-strawberry-fizz/)
-- [pina colada orange julius recipe](https://food.allwomenstalk.com/copycat-orange-julius-recipe-for-a-delicious-homemade-smoothie/)
+- [dirty soda recipes](https://food.allwomenstalk.com/tasty-and-unique-dirty-coke-mocktail/)
 - [egg nog shake fast food](https://food.allwomenstalk.com/copycat-mcdonalds-egg-nog-shake/)
+- [how to make tea with a keurig](https://food.allwomenstalk.com/redneck-tea-with-a-keurig/)
+- [pina colada orange julius recipe](https://food.allwomenstalk.com/copycat-orange-julius-recipe-for-a-delicious-homemade-smoothie/)
 - [homemade pina colada](https://food.allwomenstalk.com/delicious-homemade-pina-colada-smoothie/)
+- [red vegetable juice](https://food.allwomenstalk.com/revitalizing-red-vegetable-drinks/)
+- [dollar tree cocoa powder](https://food.allwomenstalk.com/dollar-tree-coffee-station-and-hot-cocoa-bar/)
 - [300ml semi skimmed milk calories](https://food.allwomenstalk.com/recipes-for-green-vegetable-drinks-that-are-sooo-good-for-you/)
+- [starbucks strawberry jam](https://food.allwomenstalk.com/copycat-recipe-of-starbucks-sugar-free-strawberry-fizz/)
 - [Top 10 Weight Loss Books ...](https://allwomenstalk.com/top-10-weight-loss-books/)
 - [Dieting You! - the 5-Factor Diet ...](https://allwomenstalk.com/dieting-you-the-5-factor-diet/)
 

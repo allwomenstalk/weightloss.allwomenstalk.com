@@ -3,7 +3,7 @@ title: "8 Tips for Counting Calories ..."
 description: "Be Aware of Serving Sizes; Get an App; Know Why You're Doing It; Don't Forget the Beverages; Keep a Journal"
 url: "https://weightloss.allwomenstalk.com/tips-for-counting-calories/"
 category: "weightloss"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 8 Tips for Counting Calories ...
@@ -46,16 +46,16 @@ Now that you've read this list (and checked it twice!) do you think you know how
 
 ## Related Posts
 
-- [8 Tips on Dealing with a Picky Eater ...](https://parenting.allwomenstalk.com/tips-on-dealing-with-a-picky-eater/)
 - [8 Ways to Reward Yourself when on a Diet ...](https://weightloss.allwomenstalk.com/ways-to-reward-yourself-when-on-a-diet/)
-- [8 Ways to Ensure Diet Success ...](https://diet.allwomenstalk.com/ways-to-ensure-diet-success/)
-- [8 Sneaky Ways to Cheat on Your Diet and Stay on Tr...](https://diet.allwomenstalk.com/8-sneaky-ways-to-cheat-on-your-diet-and-stay-on-track/)
-- [cooking habits](https://cooking.allwomenstalk.com/8-healthy-cooking-habits-to-follow/)
-- [9 Tips That Make Dieting Go Smoothly ...](https://diet.allwomenstalk.com/tips-that-make-dieting-go-smoothly/)
+- [8 Tips on Dealing with a Picky Eater ...](https://parenting.allwomenstalk.com/tips-on-dealing-with-a-picky-eater/)
 - [7 Things to Remember about Serving Sizes ...](https://diet.allwomenstalk.com/things-to-remember-about-serving-sizes/)
+- [8 Sneaky Ways to Cheat on Your Diet and Stay on Tr...](https://diet.allwomenstalk.com/8-sneaky-ways-to-cheat-on-your-diet-and-stay-on-track/)
 - [buddy weight loss](https://diet.allwomenstalk.com/tips-for-choosing-a-diet-buddy/)
-- [advantage of gluten free](https://food.allwomenstalk.com/tasty-and-healthy-ways-to-follow-a-gluten-free-diet/)
 - [increase your protein intake](https://diet.allwomenstalk.com/7-ways-to-increase-protein-intake/)
+- [cooking habits](https://cooking.allwomenstalk.com/8-healthy-cooking-habits-to-follow/)
+- [advantage of gluten free](https://food.allwomenstalk.com/tasty-and-healthy-ways-to-follow-a-gluten-free-diet/)
+- [8 Ways to Ensure Diet Success ...](https://diet.allwomenstalk.com/ways-to-ensure-diet-success/)
+- [9 Tips That Make Dieting Go Smoothly ...](https://diet.allwomenstalk.com/tips-that-make-dieting-go-smoothly/)
 - [8 Ways to Add Calories to Meals ...](https://cooking.allwomenstalk.com/ways-to-add-calories-to-meals/)
 - [7 Calorie-Counting Apps ...](https://diet.allwomenstalk.com/calorie-counting-apps/)
 
