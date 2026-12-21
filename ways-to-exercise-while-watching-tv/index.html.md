@@ -3,7 +3,7 @@ title: "8 Easy Exercises to Do While Watching TV to Burn Calories"
 description: "Commercial Routines; Walk, Walk, Walk!; Exercise Ball; Dumbbells; Mini Pedal Exerciser"
 url: "https://weightloss.allwomenstalk.com/ways-to-exercise-while-watching-tv/"
 category: "weightloss"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 8 Easy Exercises to Do While Watching TV to Burn Calories
@@ -90,16 +90,16 @@ Enjoy your workout while keeping yourself entertained with the shows you love. A
 
 ## Related Posts
 
-- [couch exercises to lose belly fat](https://weightloss.allwomenstalk.com/workouts-you-can-do-on-your-couch/)
-- [tone and tighten](https://weightloss.allwomenstalk.com/easy-moves-to-tone-and-tighten-your-bum/)
 - [things to do while commuting](https://weightloss.allwomenstalk.com/ways-to-exercise-while-commuting/)
-- [best cellulite exercise](https://health.allwomenstalk.com/best-cellulite-butt-workout-moves/)
-- [working out in pajamas](https://weightloss.allwomenstalk.com/ways-to-start-working-out/)
-- [couples workout ideas](https://weightloss.allwomenstalk.com/7-workout-ideas-for-couples-2/)
 - [healthyfitness](https://fitness.allwomenstalk.com/magazines-that-can-help-you-get-in-shape/)
-- [13 Ways to Get a Better Butt ...](https://weightloss.allwomenstalk.com/ways-to-get-a-better-butt/)
-- [how to make stomach tight](https://weightloss.allwomenstalk.com/ways-to-get-a-tight-stomach/)
 - [do a belly roll](https://weightloss.allwomenstalk.com/belly-dance-moves-to-tone-your-body/)
+- [working out in pajamas](https://weightloss.allwomenstalk.com/ways-to-start-working-out/)
+- [best cellulite exercise](https://health.allwomenstalk.com/best-cellulite-butt-workout-moves/)
+- [tone and tighten](https://weightloss.allwomenstalk.com/easy-moves-to-tone-and-tighten-your-bum/)
+- [13 Ways to Get a Better Butt ...](https://weightloss.allwomenstalk.com/ways-to-get-a-better-butt/)
+- [couch exercises to lose belly fat](https://weightloss.allwomenstalk.com/workouts-you-can-do-on-your-couch/)
+- [couples workout ideas](https://weightloss.allwomenstalk.com/7-workout-ideas-for-couples-2/)
+- [how to make stomach tight](https://weightloss.allwomenstalk.com/ways-to-get-a-tight-stomach/)
 - [8 Ways to Exercise despite the Heat ...](https://weightloss.allwomenstalk.com/ways-to-exercise-despite-the-heat/)
 - [8 Fun Ways to Exercise This Summer ...](https://weightloss.allwomenstalk.com/fun-ways-to-exercise-this-summer/)
 

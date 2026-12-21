@@ -3,7 +3,7 @@ title: "The Ultimate Tea Diet by Mark \"Dr. Tea\" Ukra ..."
 description: "Ladies, you are going to love this diet! Do you like hot tea or cold tea? Dr. Tea has you covered! I personally own a copy of his book and it is so…"
 url: "https://weightloss.allwomenstalk.com/the-ultimate-tea-diet-by-mark-dr-tea-ukra/"
 category: "weightloss"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # The Ultimate Tea Diet by Mark "Dr. Tea" Ukra ...
@@ -30,16 +30,16 @@ Good luck!
 
 ## Related Posts
 
-- [300ml semi skimmed milk calories](https://food.allwomenstalk.com/recipes-for-green-vegetable-drinks-that-are-sooo-good-for-you/)
 - [dollar tree cocoa powder](https://food.allwomenstalk.com/dollar-tree-coffee-station-and-hot-cocoa-bar/)
-- [starbucks strawberry jam](https://food.allwomenstalk.com/copycat-recipe-of-starbucks-sugar-free-strawberry-fizz/)
 - [dirty soda recipes](https://food.allwomenstalk.com/tasty-and-unique-dirty-coke-mocktail/)
-- [pina colada orange julius recipe](https://food.allwomenstalk.com/copycat-orange-julius-recipe-for-a-delicious-homemade-smoothie/)
-- [red vegetable juice](https://food.allwomenstalk.com/revitalizing-red-vegetable-drinks/)
-- [how to make tea with a keurig](https://food.allwomenstalk.com/redneck-tea-with-a-keurig/)
 - [egg nog shake fast food](https://food.allwomenstalk.com/copycat-mcdonalds-egg-nog-shake/)
-- [taiwan bubble tea](https://food.allwomenstalk.com/delicious-and-authentic-taiwanese-milk-tea-recipe/)
+- [starbucks strawberry jam](https://food.allwomenstalk.com/copycat-recipe-of-starbucks-sugar-free-strawberry-fizz/)
+- [300ml semi skimmed milk calories](https://food.allwomenstalk.com/recipes-for-green-vegetable-drinks-that-are-sooo-good-for-you/)
+- [how to make tea with a keurig](https://food.allwomenstalk.com/redneck-tea-with-a-keurig/)
 - [homemade pina colada](https://food.allwomenstalk.com/delicious-homemade-pina-colada-smoothie/)
+- [pina colada orange julius recipe](https://food.allwomenstalk.com/copycat-orange-julius-recipe-for-a-delicious-homemade-smoothie/)
+- [taiwan bubble tea](https://food.allwomenstalk.com/delicious-and-authentic-taiwanese-milk-tea-recipe/)
+- [red vegetable juice](https://food.allwomenstalk.com/revitalizing-red-vegetable-drinks/)
 - [Top 10 Weight Loss Books ...](https://allwomenstalk.com/top-10-weight-loss-books/)
 - [Dieting You! - the 5-Factor Diet ...](https://allwomenstalk.com/dieting-you-the-5-factor-diet/)
 
